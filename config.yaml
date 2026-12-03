@@ -417,6 +417,87 @@ spar:
         - verandadörr spröjs
         - balkongdörr spröjs
 
+  # ── 1b. Rumsavdelaren ─────────────────────────────────────────
+  # Tillagd 2026-12-03. Vitrinvägg och barhörna i vardagsrummet byggs av Ikea-stommar som målas.
+  # Här jagas BEGAGNADE BYGGDELAR: låg Billy (106 cm), påbyggnad, Norcool kyllåda, Metod/Maximera i 37 cm djup.
+  # Spåret släpper igenom det gemensamma uteslutna ordet "ikea" – det är just Ikea-delar som söks.
+  rumsavdelare:
+    namn: Rumsavdelare
+    profilfil: rumsavdelare.md
+    uteslut_undantag: [ikea]
+    tillagg: |
+      Bedöm ENBART efter profilen ovan. Det här är byggdelar, inte inredning: stil och färg spelar ingen roll.
+
+      HÅRDA REGLER (följ exakt):
+      - Billy ska vara LÅG modell: 106 cm hög och 28 cm djup. Hög Billy (202 eller 237 cm) = max 3.
+        Djup 40 cm = max 3. Står höjden inte i annonsen men bilden visar en hög hylla = max 3.
+      - Andra Ikea-hyllor (Kallax, Hemnes, Ivar, Brimnes, Baggebo, Gersby) = max 2.
+      - Kylbox, campingkyl, kyl med lock uppåt, vanlig kyl/frys, minikyl med dörr = max 3.
+      - Metod och Maximera ska vara 37 cm djupa. 60 cm djup = max 4.
+      - Trasigt, fuktskadat, svällda kanter, saknade delar = max 3.
+      - Flera rätta stommar från samma säljare = +1.
+
+      PLATS: Kunden bor i Stockholm/Åkersberga. Stockholm ger +1 (högst 10).
+      Stommar och kyl långt bort utan frakt ger -3. Det är billiga, skrymmande saker.
+    uteslut_ord:
+      - Kallax
+      - Hemnes
+      - Ivar
+      - Brimnes
+      - kylbox
+      - campingkyl
+      - kylväska
+    lardomar_bas: |
+      - Färgen på Billy, Metod och fronter spelar ingen roll, allt målas. Dra inte ner för svart, brun eller ek.
+      - Billy köpt före 2014 passar inte glashyllplanen: dra ner 2 om annonsen säger att den är äldre.
+      - Norcool kyllåda ny kostar ca 18 000 kr. Begagnad under 3 000 kr är ett fynd, 3 000–6 000 kr rimligt.
+      - En kyllåda ska ha två utdragslådor och vara 80 cm bred. Annonsen bör säga att den fungerar.
+    bedomningsregler: |
+      Kunden letar ett fåtal bestämda byggdelar. Rätt modell och rätt mått är kravet för 8 eller mer.
+      - 10: Norcool kyllåda 80 cm, fungerande, under 3 000 kr i Stockholmsområdet.
+            Eller fyra eller fler låga Billy (106 cm) från samma säljare för under 150 kr styck.
+      - 9: Norcool kyllåda, fungerande, 3 000–6 000 kr. Två–tre låga Billy i bra skick under 200 kr styck.
+           Flera Billy påbyggnadshyllor. Metod/Maximera i 37 cm djup, komplett, billigt.
+      - 8: En låg Billy i rätt mått och bra skick. Enstaka påbyggnadshylla. Släta lådfronter 80x40 eller 40x40.
+      - 6–7: Rätt sak men dyr, långt bort, slitet skick eller oklart mått.
+      - 4–5: Nära men fel mått: Metod/Maximera 60 cm djup, kyllåda av annan bredd.
+      - 0–3: Hög Billy, annan hylla, kylbox, vanlig kyl, trasigt.
+      Ett lågt pris är ett plus, inte ett tecken på låg kvalitet.
+    max_pris: 6000
+    max_pris_per_kategori:
+      Billy låg: 1500                # hela partier kan säljas ihop; per styck högst ca 400 kr
+      Kyllåda: 6000
+      Metod och Maximera 37: 1500
+      Lådfronter: 800
+    sokningar:
+      Billy låg:
+        - Billy 106
+        - Billy bokhylla 106
+        - Billy bokhylla låg
+        - Billy 80x106
+        - Billy 40x106
+        - Billy bokhylla 80x28x106
+        - Billy påbyggnad
+        - Billy påbyggnadshylla
+        - Billy överhylla
+      Kyllåda:
+        - Norcool kyllåda
+        - Norcool G1
+        - Norcool kyl
+        - kyllåda inbyggnad
+        - kyllåda
+      Metod och Maximera 37:
+        - Metod bänkskåp 37
+        - Metod väggskåp 80x37x80
+        - Metod 80x37
+        - Maximera 37
+        - Maximera låda 80x37
+        - Maximera låda 40x37
+      Lådfronter:
+        - lådfront 80x40
+        - lådfront 40x40
+        - Ikea lådfront 80x40
+
   # ── 2. Konst, glas och design ────────────────────────────────
   # Omskriven 2026-10-23 – fokus på mid-century skandinaviska kult-serier.
   # Hjärtsamlingar: Hertha Bengtson Blå/Röd Eld (Rörstrand) + Stig Lindberg Domino (Gustavsberg).

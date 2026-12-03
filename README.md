@@ -116,6 +116,7 @@ Resten styrs från `config.yaml`:
 - **max_pris** – högsta pris i kronor.
 - **sokningar** – lägg till eller ta bort sökord under respektive kategori.
 - **uteslut_ord** – ord som sorterar bort annonser direkt.
+- **uteslut_undantag** – per spår: gemensamma uteslutna ord som just det spåret ändå släpper igenom (t.ex. `ikea` för spåret Rumsavdelare).
 - **modell** – byt till `claude-sonnet-5-5` för skarpare (men dyrare) omdömen.
 
 Ändra tid i `.github/workflows/fyndjakt.yml` (raden `cron`, tiden är i UTC).

@@ -184,7 +184,10 @@ def forfiltrera(a: Annons, cfg: dict, spar: dict | None = None) -> str | None:
             if re.search(rf"(?<![\wåäö]){re.escape(ord_.lower())}{slut}", titel):
                 return f"titeln innehåller '{ord_}'"
         spar = {**spar, "uteslut_ord": []}
-    for ord_ in cfg.get("uteslut_ord", []) + spar.get("uteslut_ord", []):
+    # Spåret kan släppa igenom enskilda gemensamma ord ("ikea" för spåret som just letar Ikea-stommar).
+    undantag = {str(o).lower() for o in spar.get("uteslut_undantag", [])}
+    gemensamma = [o for o in cfg.get("uteslut_ord", []) if o.lower() not in undantag]
+    for ord_ in gemensamma + spar.get("uteslut_ord", []):
         if ord_.lower() in text:
             return f"innehåller '{ord_}'"
     for ord_ in spar.get("har_redan_ord", []):

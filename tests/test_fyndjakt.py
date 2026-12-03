@@ -1560,3 +1560,18 @@ def test_max_pris_per_kategori():
     assert main.forfiltrera(soffa, {}, spar) is None
     assert main.forfiltrera(byra, {}, spar) == "pris 30000 > 15000"
     assert main.forfiltrera(main.replace(soffa, pris=60000), {}, spar) == "pris 60000 > 50000"
+
+
+def test_spar_kan_slappa_igenom_gemensamt_uteslutet_ord():
+    """Rumsavdelar-spåret letar Ikea-stommar: det gemensamma ordet 'ikea' får inte fälla dess annonser,
+    men gäller fortfarande för alla andra spår, och spårets egna ord gäller som vanligt."""
+    cfg = {"uteslut_ord": ["ikea", "defekt"]}
+    a = auctionet.tolka(AUCTIONET_POST)
+    a.pris, a.titel, a.beskrivning = 150, "IKEA Billy bokhylla 80x106", ""
+    assert "ikea" in main.forfiltrera(a, cfg, {})
+    spar = {"uteslut_undantag": ["IKEA"], "uteslut_ord": ["202 cm"]}
+    assert main.forfiltrera(a, cfg, spar) is None
+    a.titel = "IKEA Billy bokhylla, defekt hylla"
+    assert "defekt" in main.forfiltrera(a, cfg, spar)
+    a.titel = "IKEA Billy bokhylla 80x28x202 cm"
+    assert "202 cm" in main.forfiltrera(a, cfg, spar)
