@@ -1,113 +1,118 @@
 {
-  "tid": "2026-12-02T21:35:59",
-  "annonser_totalt": 10120,
-  "nya": 2070,
-  "bedomda": 243,
-  "nya_traffar": 62,
+  "tid": "2026-12-03T02:21:07",
+  "annonser_totalt": 10004,
+  "nya": 1520,
+  "bedomda": 59,
+  "nya_traffar": 22,
   "kallor": {
     "Smakanalys": {
       "nya": 0
     },
     "Pausade sökord": 50,
     "Auctionet": {
-      "sokningar": 341,
-      "traffar": 2965,
+      "sokningar": 364,
+      "traffar": 2974,
       "fel": 0,
       "felexempel": []
     },
     "Bukowskis": {
-      "sokningar": 341,
-      "traffar": 209,
+      "sokningar": 364,
+      "traffar": 0,
       "fel": 0,
       "felexempel": []
     },
     "Myrorna": {
-      "sokningar": 341,
-      "traffar": 2339,
-      "fel": 1,
-      "felexempel": [
-        "Vicke Lindstrand vas: ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
-      ]
+      "sokningar": 364,
+      "traffar": 2427,
+      "fel": 0,
+      "felexempel": []
     },
     "Stadsmissionen": {
-      "sokningar": 341,
+      "sokningar": 364,
       "traffar": 308,
       "fel": 0,
       "felexempel": []
     },
     "Tradera": {
-      "sokningar": 341,
-      "traffar": 8079,
+      "sokningar": 364,
+      "traffar": 8104,
       "fel": 0,
       "felexempel": []
     },
     "Väntande från tidigare": 0,
-    "Återanvända betyg": 205,
+    "Återanvända betyg": 30,
     "Egen modell": {
-      "bortsorterade": 64,
+      "bortsorterade": 17,
       "spår med modell": 5
     },
     "Från kön": 0,
     "Bedömning": {
-      "batch": 243,
+      "batch": 59,
       "direkt": 0
     },
     "Priser": {
-      "kollade": 160,
-      "nytt pris": 4,
+      "kollade": 161,
+      "nytt pris": 2,
       "avslutade": 0,
       "missade": 2
     },
     "Flipp": {
-      "priser uppdaterade": 24,
-      "bedömda": 73,
-      "nyproduktion": 8,
-      "jämförelse utan typ": 4,
-      "kandidater": 1496,
-      "betyg 10": 1
+      "priser uppdaterade": 14,
+      "bedömda": 5,
+      "nyproduktion": 2,
+      "jämförelse utan typ": 0,
+      "kandidater": 1410,
+      "betyg 10": 0
     },
-    "Tradera-orter ifyllda": 21,
+    "Tradera-orter ifyllda": 1,
     "Prisjämförelse": {
-      "fynd": 120,
-      "med_data": 53
+      "fynd": 43,
+      "med_data": 17
     },
     "Notiser": {
       "skickade": 0
     },
     "Miniatyrer": {
-      "saknades": 127,
-      "nya": 127,
-      "hamtade": 50,
+      "saknades": 28,
+      "nya": 28,
+      "hamtade": 3,
       "misslyckade": 0,
-      "borttagna": 12
+      "borttagna": 0
     },
     "Tid (min)": {
-      "förberedelser": 0.2,
-      "hämtning": 24.6,
-      "prisuppdatering": 2.9,
-      "bedömning": 2.8,
-      "prisjämförelse": 3.4,
-      "uppladdning": 0.9
+      "förberedelser": 0.4,
+      "hämtning": 28.2,
+      "prisuppdatering": 2.3,
+      "bedömning": 2.2,
+      "prisjämförelse": 1.3,
+      "uppladdning": 0.4
     }
   },
   "kostnad": {
+    "Kategoriprofiler": {
+      "anrop": 4,
+      "in": 6703,
+      "ut": 2413,
+      "usd": 0.0375,
+      "kr": 0.39
+    },
     "Bedömning batch": {
-      "anrop": 58,
-      "in": 391199,
-      "ut": 25616,
-      "usd": 0.2596,
-      "kr": 2.73
+      "anrop": 22,
+      "in": 108413,
+      "ut": 5689,
+      "usd": 0.0684,
+      "kr": 0.72
     },
     "Flipp-identifiering": {
-      "anrop": 15,
-      "in": 100581,
-      "ut": 9394,
-      "usd": 0.1476,
-      "kr": 1.55
+      "anrop": 1,
+      "in": 8359,
+      "ut": 659,
+      "usd": 0.0117,
+      "kr": 0.12
     },
     "Totalt": {
-      "kr": 4.28
+      "kr": 1.23
     }
   },
-  "stadsmissionen_katalog": 1547
+  "stadsmissionen_katalog": 1546
 }
