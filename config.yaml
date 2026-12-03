@@ -215,6 +215,12 @@ spar:
         60–70-talskrona i mässing med glasstavar i rätt storlek. 6–7 = rätt typ men mått saknas, eller för stor.
         0–3 = krona med facetterade kulor och prismor (Hollywood regency, bröllopstårta), nyproducerad
         kristallplafond, korgkrona, krom, Sputnik, för stora hotellkronor. Prisnivå 2 000–8 000 kr, max 12 000 kr.
+      - HÖRNSKÅP (tillagt 2026-12-03): kunden söker ett HÖGT golvstående hörnskåp i mörkt trä (mahogny, valnöt,
+        mörkbetsat) till Reading Room. Höjd 190–215 cm är rätt (9 om allt stämmer). Under 185 cm eller över 220 cm = max 5.
+        Sidan mot väggen ska helst vara högst 60 cm, alltså frontbredd högst ca 85 cm; bredare = max 6.
+        Glasdörrar eller spröjsat glas upptill är ett plus (böcker bakom glas). Tät rygg är ett krav.
+        Hängande hörnskåp och låga hörnskåp/sidoskåp = max 4. Ljus ek, furu, vitmålat och allmogemålat = max 3.
+        Stilmöbler från 1900-talet i mörkt trä är okej om måtten stämmer och priset är lågt (7–8).
     bedomningsregler: |
       Kunden inreder ett engelskt bibliotek (Sherlock Holmes-era, 1880-1920). Mahogny, läder,
       varm mässing, antikvarisk känsla. Kunden behöver EN av varje sak (en matta, ett skrivbord, ett par
@@ -242,6 +248,7 @@ spar:
       Soffor: 15000                  # Loveseat 2-sits: absolut tak 15 000 kr. Sweet spot 5 000–10 000 kr.
       Takkrona matbord: 12000        # Fagerlund/Orrefors: normalt 2 000–8 000 kr, max 12 000 kr.
       Dörrar spröjsade: 4000         # Skjutdörr till rumsavdelaren: 200–2 000 kr normalt, max 4 000 kr.
+      Hörnskåp: 6000                 # Högt hörnskåp i mörkt trä: 400–4 000 kr normalt, max 6 000 kr.
     sokningar:
       Soffor:
         # ─── Howard-stil 2-sits/loveseat/settee i cognac/tan läder – TOPPRIO 2026-11-05 ───
@@ -416,6 +423,18 @@ spar:
         - dörrblad glas
         - verandadörr spröjs
         - balkongdörr spröjs
+      Hörnskåp:
+        # ─── Högt hörnskåp till Reading Room – tillagd 2026-12-03 ───
+        # Ska stå i hörnet bakom rumsavdelaren och dölja en 2 m hög golvlampa. Fler kan stå i rummets andra hörn.
+        - hörnskåp mahogny
+        - hörnvitrin
+        - vitrinhörnskåp
+        - hörnskåp glasdörrar
+        - hörnskåp spröjsat
+        - hörnskåp 1800-tal
+        - hörnskåp engelskt
+        - hörnskåp antikt
+        - hörnskåp med överdel
 
   # ── 1b. Rumsavdelaren ─────────────────────────────────────────
   # Tillagd 2026-12-03. Vitrinvägg och barhörna i vardagsrummet byggs av Ikea-stommar som målas.
