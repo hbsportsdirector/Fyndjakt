@@ -1,7 +1,7 @@
 # Köra Fyndjakt hemma (EVO-X1)
 
 Nattjakten kan köras på din egen dator i stället för på GitHub. Vinsten är två saker: **den går när du vill** (GitHub
-försenar schemalagda körningar flera timmar och hoppar ibland över dem), och den kan **leta varje timme** på Tradera
+försenar schemalagda körningar flera timmar och hoppar ibland över dem), och den kan **leta flera gånger om dagen** på Tradera
 och Myrorna, där billiga saker försvinner inom några timmar. GitHub-jobbet finns kvar som reserv: det ser i
 `data/senaste_korning.json` om kvällens körning redan är gjord hemma och hoppar då över.
 
@@ -63,26 +63,26 @@ Det lägger in två uppgifter i Windows schemaläggare:
 
 - **Fyndjakt kväll**, 21:00 varje dag: hela körningen, som nattjobbet på GitHub. Klar vid 22-tiden, innan GitHubs
   första försök, som då hoppar över. Är datorn av tar GitHub över som förut.
-- **Fyndjakt timme**, varje hel timme 07–23: snabbkörning – bara Tradera och Myrorna, högst 60 bedömningar och
+- **Fyndjakt snabb**, 08:00, 13:00 och 18:00: snabbkörning – bara Tradera och Myrorna, högst 60 bedömningar och
   30 prisjämförelser per gång (ändra med `snabb_max_bedomningar` och `snabb_max_prisjamforelser` i `config.yaml`).
   Räknas inte som kvällens körning.
 
 Datorn måste vara igång: Inställningar → System → Ström → "Försätt enheten i viloläge" på **Aldrig** när den är nätansluten.
 
-Prova direkt: `Start-ScheduledTask -TaskName 'Fyndjakt timme'`, och läs `data\hemma.log`.
+Prova direkt: `Start-ScheduledTask -TaskName 'Fyndjakt snabb'`, och läs `data\hemma.log`.
 
 ## Att veta
 
 - Två körningar går aldrig samtidigt (lås i `data\hemma.lock`). Kör något redan hoppar timkörningen över, medan
-  kvällskörningen väntar upp till 45 minuter – timkörningen startar också 21:00.
+  kvällskörningen väntar upp till 45 minuter.
 - Resultatet (`data/sedda.db` med mera) committas och pushas till main efter varje körning, så att GitHub-reserven ser
   samma läge. Skriptet ställer sig alltid på grenen `main` och hämtar senaste koden före varje körning. Krockar
   datafilerna med något som pushats under tiden tar det GitHubs kod och lägger sina egna datafiler ovanpå – inget
   rebase som kan lämna repot "utanför en gren".
-- Stäng av: `Unregister-ScheduledTask -TaskName "Fyndjakt kväll","Fyndjakt timme" -Confirm:$false`. GitHub tar då
+- Stäng av: `Unregister-ScheduledTask -TaskName "Fyndjakt kväll","Fyndjakt snabb" -Confirm:$false`. GitHub tar då
   över nästa natt utan att något behöver ändras.
 - `data/sedda.db` städas i början av varje körning: utgångna annonser töms på bilder och länkar efter två veckor,
   rader äldre än 60 dagar tas bort, och filen krymps. Den bör hålla sig kring 40–60 MB (GitHub varnar över 50 MB,
   men stoppar först vid 100).
-- Kostnad: snabbkörningarna är små (högst 60 bedömningar à ca 2,5 öre), men de är 17 om dagen. Räkna med ungefär
-  samma Claude-kostnad per dag som en nattkörning till.
+- Kostnad: snabbkörningarna är små (högst 60 bedömningar à ca 2,5 öre), men de är bara 3 om dagen, så kostnaden
+  blir en bråkdel av en nattkörning.

@@ -329,7 +329,7 @@ def tid_text() -> str:
     return "Tid: " + ", ".join(f"{k} {v:g} min" for k, v in TID.items()) + f" – totalt {sum(TID.values()):g} min."
 
 
-# Snabbkörning (varje timme hemma): bara det som dyker upp löpande – Tradera och Myrorna – med liten budget, utan att
+# Snabbkörning (några gånger per dag hemma): bara det som dyker upp löpande – Tradera och Myrorna – med liten budget, utan att
 # beta av kön från tidigare nätter. Räknas inte som nattens körning (ingen rapport), så GitHub kör ändå om datorn är av.
 SNABB_KALLOR = {"tradera", "myrorna"}
 
