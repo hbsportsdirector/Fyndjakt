@@ -1,115 +1,111 @@
 {
-  "tid": "2026-12-15T21:34:02",
-  "annonser_totalt": 9371,
-  "nya": 1502,
-  "bedomda": 189,
-  "nya_traffar": 57,
+  "tid": "2026-12-16T19:29:37",
+  "annonser_totalt": 9160,
+  "nya": 1380,
+  "bedomda": 145,
+  "nya_traffar": 26,
   "kallor": {
     "Smakanalys": {
       "nya": 0
     },
-    "Pausade sökord": 55,
+    "Pausade sökord": 57,
     "Auctionet": {
-      "sokningar": 368,
-      "traffar": 2266,
+      "sokningar": 366,
+      "traffar": 2246,
       "fel": 0,
       "felexempel": []
     },
     "Bukowskis": {
-      "sokningar": 368,
-      "traffar": 161,
+      "sokningar": 366,
+      "traffar": 0,
       "fel": 0,
       "felexempel": []
     },
     "Myrorna": {
-      "sokningar": 368,
-      "traffar": 1857,
-      "fel": 3,
-      "felexempel": [
-        "bankers lamp: ReadTimeout: HTTPSConnectionPool(host='www.myrorna.se', port=443): Read timed out. (read timeout=30)",
-        "bordslampa mässing antik: ReadTimeout: HTTPSConnectionPool(host='www.myrorna.se', port=443): Read timed out. (read timeout=30)",
-        "mässings kandelaber: ReadTimeout: HTTPSConnectionPool(host='www.myrorna.se', port=443): Read timed out. (read timeout=30)"
-      ]
+      "sokningar": 366,
+      "traffar": 1889,
+      "fel": 0,
+      "felexempel": []
     },
     "Stadsmissionen": {
-      "sokningar": 368,
+      "sokningar": 366,
       "traffar": 342,
       "fel": 0,
       "felexempel": []
     },
     "Tradera": {
-      "sokningar": 368,
-      "traffar": 7946,
+      "sokningar": 366,
+      "traffar": 7914,
       "fel": 0,
       "felexempel": []
     },
     "Väntande från tidigare": 0,
-    "Återanvända betyg": 155,
+    "Återanvända betyg": 99,
     "Egen modell": {
-      "bortsorterade": 44,
+      "bortsorterade": 29,
       "spår med modell": 5
     },
     "Från kön": 0,
     "Bedömning": {
-      "batch": 189,
+      "batch": 145,
       "direkt": 0
     },
     "Priser": {
-      "kollade": 155,
-      "nytt pris": 10,
+      "kollade": 152,
+      "nytt pris": 6,
       "avslutade": 0,
-      "missade": 2
+      "missade": 3
     },
     "Flipp": {
-      "priser uppdaterade": 44,
-      "bedömda": 44,
-      "nyproduktion": 9,
-      "jämförelse utan typ": 5,
-      "kandidater": 1072,
-      "betyg 10": 1
+      "priser uppdaterade": 36,
+      "bedömda": 55,
+      "nyproduktion": 7,
+      "jämförelse utan typ": 6,
+      "kandidater": 1069,
+      "betyg 10": 0
     },
-    "Tradera-orter ifyllda": 26,
+    "Tradera-orter ifyllda": 10,
     "Prisjämförelse": {
-      "fynd": 120,
-      "med_data": 43
+      "fynd": 73,
+      "med_data": 29
     },
     "Notiser": {
       "skickade": 0
     },
     "Miniatyrer": {
-      "saknades": 16,
-      "nya": 16,
-      "hamtade": 4,
+      "saknades": 66,
+      "nya": 66,
+      "hamtade": 26,
       "misslyckade": 0,
-      "borttagna": 11
+      "borttagna": 10
     },
     "Tid (min)": {
       "förberedelser": 0.1,
-      "hämtning": 25.8,
+      "hämtning": 27.9,
       "prisuppdatering": 2.9,
-      "bedömning": 2.2,
-      "prisjämförelse": 2.1,
-      "uppladdning": 0.2
+      "bedömning": 2.8,
+      "prisjämförelse": 1.8,
+      "uppladdning": 0.4
     }
   },
   "kostnad": {
     "Bedömning batch": {
-      "anrop": 51,
-      "in": 319783,
-      "ut": 19309,
-      "usd": 0.2082,
-      "kr": 2.19
+      "anrop": 40,
+      "in": 236593,
+      "ut": 14791,
+      "usd": 0.1553,
+      "kr": 1.63
     },
     "Flipp-identifiering": {
-      "anrop": 9,
-      "in": 64141,
-      "ut": 5589,
-      "usd": 0.0921,
-      "kr": 0.97
+      "anrop": 11,
+      "in": 82212,
+      "ut": 6881,
+      "usd": 0.1166,
+      "kr": 1.22
     },
     "Totalt": {
-      "kr": 3.15
+      "kr": 2.85
     }
   },
-  "stadsmissionen_katalog": 1579
+  "stadsmissionen_katalog": 1587
 }
