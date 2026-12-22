@@ -1,86 +1,90 @@
 {
-  "tid": "2026-12-22T03:10:36",
-  "annonser_totalt": 8865,
-  "nya": 2489,
-  "bedomda": 829,
-  "nya_traffar": 23,
+  "tid": "2026-12-22T21:30:56",
+  "annonser_totalt": 9250,
+  "nya": 2874,
+  "bedomda": 950,
+  "nya_traffar": 19,
   "kallor": {
     "Smakanalys": {
       "nya": 0
     },
-    "Pausade sökord": 58,
+    "Pausade sökord": 51,
     "Auctionet": {
-      "sokningar": 365,
-      "traffar": 2204,
+      "sokningar": 372,
+      "traffar": 2473,
       "fel": 0,
       "felexempel": []
     },
     "Bukowskis": {
-      "sokningar": 365,
-      "traffar": 0,
+      "sokningar": 372,
+      "traffar": 192,
       "fel": 0,
       "felexempel": []
     },
     "Myrorna": {
-      "sokningar": 365,
-      "traffar": 1782,
+      "sokningar": 372,
+      "traffar": 1974,
       "fel": 0,
       "felexempel": []
     },
     "Stadsmissionen": {
-      "sokningar": 365,
-      "traffar": 306,
-      "fel": 0,
-      "felexempel": []
+      "sokningar": 372,
+      "traffar": 0,
+      "fel": 1,
+      "felexempel": [
+        "Blå Eld röd: ConnectTimeout: HTTPSConnectionPool(host='www.stadsmissionen.se', port=443): Max retries exceeded with url: /shop/hem?page=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.stadsmissionen.se', port=443) at "
+      ]
     },
     "Tradera": {
-      "sokningar": 365,
-      "traffar": 7696,
-      "fel": 0,
-      "felexempel": []
+      "sokningar": 372,
+      "traffar": 7826,
+      "fel": 1,
+      "felexempel": [
+        "Blå Eld sockerkar: ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+      ]
     },
     "Väntande från tidigare": 0,
-    "Återanvända betyg": 195,
+    "Återanvända betyg": 107,
     "Egen modell": {
-      "bortsorterade": 60,
+      "bortsorterade": 66,
       "spår med modell": 5
     },
     "Bedömning": {
       "batch": 0,
-      "direkt": 829
+      "direkt": 950
     },
     "Varning": "Slut på krediter hos Anthropic – fyll på under Plans & Billing.",
     "Priser": {
-      "kollade": 156,
-      "nytt pris": 25,
+      "kollade": 155,
+      "nytt pris": 20,
       "avslutade": 0,
       "missade": 4
     },
     "Flipp": {
-      "priser uppdaterade": 22
+      "priser uppdaterade": 17
     },
-    "Tradera-orter ifyllda": 21,
+    "Tradera-orter ifyllda": 14,
     "Prisjämförelse": {
-      "fynd": 85,
-      "med_data": 19
+      "fynd": 33,
+      "med_data": 16
     },
     "Notiser": {
       "skickade": 0
     },
     "Miniatyrer": {
-      "saknades": 45,
-      "nya": 45,
-      "hamtade": 45,
+      "saknades": 24,
+      "nya": 24,
+      "hamtade": 24,
       "misslyckade": 0,
-      "borttagna": 22
+      "borttagna": 32
     },
     "Tid (min)": {
       "förberedelser": 0.1,
-      "hämtning": 27.9,
-      "prisuppdatering": 1.6,
+      "hämtning": 28.2,
+      "prisuppdatering": 1.1,
       "bedömning": 0.0,
-      "prisjämförelse": 1.9,
-      "uppladdning": 0.8
+      "prisjämförelse": 0.7,
+      "uppladdning": 0.3
     }
   },
   "kostnad": {
@@ -88,5 +92,5 @@
       "kr": 0.0
     }
   },
-  "stadsmissionen_katalog": 1556
+  "stadsmissionen_katalog": 0
 }
