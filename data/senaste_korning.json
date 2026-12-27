@@ -1,48 +1,48 @@
 {
-  "tid": "2026-12-26T21:29:26",
-  "annonser_totalt": 9654,
-  "nya": 3378,
+  "tid": "2026-12-27T21:31:19",
+  "annonser_totalt": 8900,
+  "nya": 3019,
   "bedomda": 950,
-  "nya_traffar": 9,
+  "nya_traffar": 23,
   "kallor": {
     "Smakanalys": {
       "nya": 0
     },
-    "Pausade sökord": 45,
+    "Pausade sökord": 46,
     "Auctionet": {
-      "sokningar": 378,
-      "traffar": 2217,
+      "sokningar": 377,
+      "traffar": 2075,
       "fel": 0,
       "felexempel": []
     },
     "Bukowskis": {
-      "sokningar": 378,
-      "traffar": 164,
+      "sokningar": 377,
+      "traffar": 186,
       "fel": 0,
       "felexempel": []
     },
     "Myrorna": {
-      "sokningar": 378,
-      "traffar": 3885,
+      "sokningar": 377,
+      "traffar": 2336,
       "fel": 0,
       "felexempel": []
     },
     "Stadsmissionen": {
-      "sokningar": 378,
-      "traffar": 384,
+      "sokningar": 377,
+      "traffar": 369,
       "fel": 0,
       "felexempel": []
     },
     "Tradera": {
-      "sokningar": 378,
-      "traffar": 8067,
+      "sokningar": 377,
+      "traffar": 7912,
       "fel": 0,
       "felexempel": []
     },
     "Väntande från tidigare": 0,
-    "Återanvända betyg": 109,
+    "Återanvända betyg": 175,
     "Egen modell": {
-      "bortsorterade": 205,
+      "bortsorterade": 62,
       "spår med modell": 5
     },
     "Bedömning": {
@@ -59,28 +59,28 @@
     "Flipp": {
       "priser uppdaterade": 17
     },
-    "Tradera-orter ifyllda": 9,
+    "Tradera-orter ifyllda": 23,
     "Prisjämförelse": {
-      "fynd": 26,
-      "med_data": 11
+      "fynd": 67,
+      "med_data": 28
     },
     "Notiser": {
       "skickade": 0
     },
     "Miniatyrer": {
-      "saknades": 16,
-      "nya": 16,
-      "hamtade": 16,
+      "saknades": 39,
+      "nya": 39,
+      "hamtade": 38,
       "misslyckade": 0,
-      "borttagna": 20
+      "borttagna": 22
     },
     "Tid (min)": {
       "förberedelser": 0.1,
-      "hämtning": 27.0,
-      "prisuppdatering": 1.3,
+      "hämtning": 27.6,
+      "prisuppdatering": 1.2,
       "bedömning": 0.0,
-      "prisjämförelse": 0.5,
-      "uppladdning": 0.3
+      "prisjämförelse": 1.5,
+      "uppladdning": 0.4
     }
   },
   "kostnad": {
@@ -88,5 +88,5 @@
       "kr": 0.0
     }
   },
-  "stadsmissionen_katalog": 1579
+  "stadsmissionen_katalog": 1567
 }
