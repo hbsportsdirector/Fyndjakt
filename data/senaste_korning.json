@@ -1,48 +1,48 @@
 {
-  "tid": "2026-12-27T21:31:19",
-  "annonser_totalt": 8900,
-  "nya": 3019,
+  "tid": "2026-12-28T19:30:59",
+  "annonser_totalt": 9131,
+  "nya": 3364,
   "bedomda": 950,
-  "nya_traffar": 23,
+  "nya_traffar": 16,
   "kallor": {
     "Smakanalys": {
       "nya": 0
     },
-    "Pausade sökord": 46,
+    "Pausade sökord": 44,
     "Auctionet": {
-      "sokningar": 377,
-      "traffar": 2075,
+      "sokningar": 379,
+      "traffar": 2191,
       "fel": 0,
       "felexempel": []
     },
     "Bukowskis": {
-      "sokningar": 377,
-      "traffar": 186,
+      "sokningar": 379,
+      "traffar": 0,
       "fel": 0,
       "felexempel": []
     },
     "Myrorna": {
-      "sokningar": 377,
-      "traffar": 2336,
+      "sokningar": 379,
+      "traffar": 1970,
       "fel": 0,
       "felexempel": []
     },
     "Stadsmissionen": {
-      "sokningar": 377,
-      "traffar": 369,
+      "sokningar": 379,
+      "traffar": 377,
       "fel": 0,
       "felexempel": []
     },
     "Tradera": {
-      "sokningar": 377,
-      "traffar": 7912,
+      "sokningar": 379,
+      "traffar": 8308,
       "fel": 0,
       "felexempel": []
     },
     "Väntande från tidigare": 0,
-    "Återanvända betyg": 175,
+    "Återanvända betyg": 149,
     "Egen modell": {
-      "bortsorterade": 62,
+      "bortsorterade": 49,
       "spår med modell": 5
     },
     "Bedömning": {
@@ -52,35 +52,35 @@
     "Varning": "Slut på krediter hos Anthropic – fyll på under Plans & Billing.",
     "Priser": {
       "kollade": 150,
-      "nytt pris": 17,
+      "nytt pris": 54,
       "avslutade": 0,
       "missade": 1
     },
     "Flipp": {
-      "priser uppdaterade": 17
+      "priser uppdaterade": 13
     },
-    "Tradera-orter ifyllda": 23,
+    "Tradera-orter ifyllda": 16,
     "Prisjämförelse": {
-      "fynd": 67,
-      "med_data": 28
+      "fynd": 59,
+      "med_data": 17
     },
     "Notiser": {
       "skickade": 0
     },
     "Miniatyrer": {
-      "saknades": 39,
-      "nya": 39,
-      "hamtade": 38,
+      "saknades": 28,
+      "nya": 28,
+      "hamtade": 28,
       "misslyckade": 0,
-      "borttagna": 22
+      "borttagna": 51
     },
     "Tid (min)": {
       "förberedelser": 0.1,
-      "hämtning": 27.6,
-      "prisuppdatering": 1.2,
+      "hämtning": 30.9,
+      "prisuppdatering": 1.5,
       "bedömning": 0.0,
       "prisjämförelse": 1.5,
-      "uppladdning": 0.4
+      "uppladdning": 0.7
     }
   },
   "kostnad": {
@@ -88,5 +88,5 @@
       "kr": 0.0
     }
   },
-  "stadsmissionen_katalog": 1567
+  "stadsmissionen_katalog": 1584
 }
