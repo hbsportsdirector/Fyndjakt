@@ -1,124 +1,111 @@
 {
-  "tid": "2026-12-31T02:16:42",
-  "annonser_totalt": 9020,
-  "nya": 2904,
-  "bedomda": 692,
-  "nya_traffar": 125,
+  "tid": "2026-12-31T21:34:24",
+  "annonser_totalt": 8851,
+  "nya": 1510,
+  "bedomda": 261,
+  "nya_traffar": 52,
   "kallor": {
     "Smakanalys": {
       "nya": 0
     },
-    "Pausade sökord": 39,
+    "Pausade sökord": 50,
     "Auctionet": {
-      "sokningar": 384,
-      "traffar": 2033,
+      "sokningar": 373,
+      "traffar": 1942,
       "fel": 0,
       "felexempel": []
     },
     "Bukowskis": {
-      "sokningar": 384,
-      "traffar": 0,
+      "sokningar": 373,
+      "traffar": 176,
       "fel": 0,
       "felexempel": []
     },
     "Myrorna": {
-      "sokningar": 384,
-      "traffar": 2111,
+      "sokningar": 373,
+      "traffar": 2009,
       "fel": 0,
       "felexempel": []
     },
     "Stadsmissionen": {
-      "sokningar": 384,
-      "traffar": 391,
+      "sokningar": 373,
+      "traffar": 362,
       "fel": 0,
       "felexempel": []
     },
     "Tradera": {
-      "sokningar": 384,
-      "traffar": 8200,
+      "sokningar": 373,
+      "traffar": 7943,
       "fel": 0,
       "felexempel": []
     },
     "Väntande från tidigare": 0,
-    "Återanvända betyg": 114,
+    "Återanvända betyg": 78,
     "Egen modell": {
-      "bortsorterade": 53,
+      "bortsorterade": 56,
       "spår med modell": 5
     },
-    "Sållning": {
-      "sållade": 1682,
-      "bortsållade": 775,
-      "över gränsen per sökord": 144,
-      "kvar": 763
-    },
-    "Från kön": 144,
+    "Från kön": 0,
     "Bedömning": {
-      "batch": 692,
+      "batch": 261,
       "direkt": 0
     },
     "Priser": {
       "kollade": 151,
-      "nytt pris": 38,
+      "nytt pris": 11,
       "avslutade": 0,
       "missade": 0
     },
     "Flipp": {
-      "priser uppdaterade": 19,
-      "bedömda": 22,
-      "nyproduktion": 2,
-      "jämförelse utan typ": 3,
-      "kandidater": 1021,
+      "priser uppdaterade": 11,
+      "bedömda": 26,
+      "nyproduktion": 5,
+      "jämförelse utan typ": 5,
+      "kandidater": 972,
       "betyg 10": 0
     },
-    "Tradera-orter ifyllda": 10,
+    "Tradera-orter ifyllda": 6,
     "Prisjämförelse": {
-      "fynd": 120,
-      "med_data": 43
+      "fynd": 111,
+      "med_data": 42
     },
     "Notiser": {
       "skickade": 0
     },
     "Miniatyrer": {
-      "saknades": 249,
-      "nya": 249,
-      "hamtade": 26,
+      "saknades": 96,
+      "nya": 96,
+      "hamtade": 20,
       "misslyckade": 0,
-      "borttagna": 17
+      "borttagna": 12
     },
     "Tid (min)": {
       "förberedelser": 0.1,
-      "hämtning": 29.5,
-      "prisuppdatering": 4.7,
-      "bedömning": 1.4,
-      "prisjämförelse": 2.6,
-      "uppladdning": 0.4
+      "hämtning": 26.1,
+      "prisuppdatering": 2.9,
+      "bedömning": 2.4,
+      "prisjämförelse": 2.0,
+      "uppladdning": 0.3
     }
   },
   "kostnad": {
-    "Sållning": {
-      "anrop": 44,
-      "in": 277114,
-      "ut": 13983,
-      "usd": 0.1735,
-      "kr": 1.82
-    },
     "Bedömning batch": {
-      "anrop": 151,
-      "in": 1162952,
-      "ut": 73777,
-      "usd": 0.7659,
-      "kr": 8.04
+      "anrop": 65,
+      "in": 386007,
+      "ut": 26877,
+      "usd": 0.2602,
+      "kr": 2.73
     },
     "Flipp-identifiering": {
-      "anrop": 5,
-      "in": 33474,
-      "ut": 2790,
-      "usd": 0.0474,
-      "kr": 0.5
+      "anrop": 6,
+      "in": 36820,
+      "ut": 3291,
+      "usd": 0.0533,
+      "kr": 0.56
     },
     "Totalt": {
-      "kr": 10.36
+      "kr": 3.29
     }
   },
-  "stadsmissionen_katalog": 1607
+  "stadsmissionen_katalog": 1625
 }
